@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>News</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="mynews.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <div class="top-header">
+
+        <!-- LOGO -->
+
+        <div class="logo">
+            <img src="imagelogo.png" alt="QUAY Logo">
+        </div>
+
+        <!-- RIGHT MENU -->
+
+        <div class="right-menu">
+
+            <a href="#" class="top-link">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>Search</span>
+            </a>
+
+            <a href="#" class="top-link" onclick="openCustomerLogin(event)">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Login</span>
+                </a>
+				
+			
+			<div id="customerLoginPopup" class="customer-login-overlay">
+
+   <div class="customer-login-box">
+
+        <button type="button"
+                class="customer-login-close"
+                onclick="closeCustomerLogin()">
+            &times;
+        </button>
+
+        <h2>QUAY GLOBAL LOGISTICS</h2>
+        <p>Customer Login</p>
+
+        <form action="customer_login.php" method="GET">
+            <button type="submit" class="customer-login-btn">
+                Continue to Customer Login
+            </button>
+        </form>
+
+        <div class="customer-login-register">
+            New customer?
+            <a href="customer_register.php">Register Here</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openCustomerLogin(event) {
+    if (event) event.preventDefault();
+
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "flex";
+    } else {
+        alert("Customer login popup not found.");
+    }
+}
+
+function closeCustomerLogin() {
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
+</script>
+
+            <a href="contact.html" class="blue-button">
+                Quote
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- NAVIGATION -->
+
+    <nav class="navigation">
+
+        <a href="services.html">Services</a>
+
+        <a href="news.html">News</a>
+
+        <a href="about.html">About Quay</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+
+</header>
+
+
+<!-- NEWS BANNER -->
+
+<div id="wrapper">
+
+    <div class="news">
+	<div class="logistics-gallery">
+	<div class="slidecontainer">
+	
+		<div class="mySlides">
+			<div class="numbertext">1 / 6</div>
+			<img src="newsimage.png">
+		</div>
+		
+		<div class="mySlides">
+			<div class="numbertext">2 / 6</div>
+			<img src="airport.png">
+		</div>
+		
+		<div class="mySlides">
+			<div class="numbertext">3 / 6</div>
+			<img src="custom1.png">
+		</div>
+		
+		<div class="mySlides">
+			<div class="numbertext">4 / 6</div>
+			<img src="haulage.png">
+		</div>
+
+		<div class="mySlides">
+			<div class="numbertext">5 / 6</div>
+			<img src="project.png">
+		</div>
+
+		<div class="mySlides">
+			<div class="numbertext">6 / 6</div>
+			<img src="warehousing.png">
+		</div>
+
+		</div>
+
+		<div class="caption-container">
+			<p id="caption"></p>
+		</div>
+		
+		<div class="gallery-row">
+		
+			<div class="gallery-column">
+				<img class="demo"
+					 src="newsimage.png"
+					 onclick="currentSlide(1)"
+					 alt="Sea Freight">
+				<span>Sea Freight</span>
+			</div>
+		
+			<div class="gallery-column">
+				<img class="demo"
+					 src="airport.png"
+					 onclick="currentSlide(2)"
+					 alt="Air Freight">
+				<span>Air Freight</span>
+			</div>
+		
+			<div class="gallery-column">
+				<img class="demo"
+					 src="custom1.png"
+					 onclick="currentSlide(3)"
+					 alt="Customs Clearance">
+				<span>Customs Clearance</span>
+			</div>
+		
+			<div class="gallery-column">
+				<img class="demo"
+					 src="haulage.png"
+					 onclick="currentSlide(4)"
+					 alt="Haulage & Transporatation">
+				<span>Haulage & Transporatation</span>
+			</div>
+		
+			<div class="gallery-column">
+				<img class="demo"
+					 src="project.png"
+					 onclick="currentSlide(5)"
+					 alt="Project Cargo">
+				<span>Project Cargo</span>
+			</div>
+		
+			<div class="gallery-column">
+				<img class="demo"
+					 src="warehousing.png"
+					 onclick="currentSlide(6)"
+					 alt="Warehousing">
+				<span>Warehousing</span>
+			</div>
+		</div>
+		
+		<div class="text-block">
+        <h1>News</h1>
+
+        <p>
+            Stay updated with our latest company<br>
+			announcements,service updates<br>
+            and industry insights.
+        </p>
+		</div>
+		</div>
+	</div>
+    </div>
+
+</div>
+
+<script>
+
+let slideIndex = 1;
+
+showSlides(slideIndex);
+
+function plusSlides(n) {
+    showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+    showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+
+    let i;
+
+    let slides = document.getElementsByClassName("mySlides");
+
+    let dots = document.getElementsByClassName("demo");
+
+    let captionText = document.getElementById("caption");
+
+    if (n > slides.length) {
+        slideIndex = 1;
+    }
+
+    if (n < 1) {
+        slideIndex = slides.length;
+    }
+
+    for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+    }
+
+    for (i = 0; i < dots.length; i++) {
+        dots[i].classList.remove("active");
+    }
+
+    slides[slideIndex - 1].style.display = "block";
+
+    dots[slideIndex - 1].classList.add("active");
+
+    captionText.textContent = dots[slideIndex - 1].alt;
+}
+
+</script>
+
+
+<!-- NEWS SECTION -->
+
+<div id="wrapper1">
+
+
+    <!-- FIRST NEWS CARD -->
+
+    <div class="new-container">
+
+        <div class="news-card">
+
+            <div class="news-image">
+
+                <img src="companyimage1.png" class="image2" alt="Company Update">
+
+                <span class="news-category">
+                    Company Update
+                </span>
+
+            </div>
+
+            <div class="news-content">
+
+                <h2>
+                    A New Chapter for<br>
+                    QUAY GLOBAL LOGISTICS
+                </h2>
+
+                <div class="news-date">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                    <span>3 July 2026</span>
+
+                </div>
+
+                <p>
+                    We are pleased to announce our new
+                    corporate identity as QUAY GLOBAL
+                    LOGISTICS SDN. BHD.,<br>
+                    effective 3 July 2026.
+                </p>
+
+                <a href="about.html" class="news-readmore">
+
+                    Read More
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SECOND NEWS CARD -->
+
+    <div class="new-container1">
+
+        <div class="news-card1">
+
+            <div class="news-image1">
+
+                <img src="company3.png" class="image3" alt="Integrated Logistics">
+
+                <span class="news-category1">
+                    Our Services
+                </span>
+
+            </div>
+
+            <div class="news-content1">
+
+                <h2>
+                    Introducing QUAY's<br>
+                    Integrated Logistics Solutions
+                </h2>
+
+                <div class="news-date1">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                    <span>15 June 2026</span>
+
+                </div>
+
+                <p>
+                    From sea and air freight to haulage, customs
+                    clearance and warehousing - a complete
+                    end-to-end logistics partner.
+                </p>
+
+                <a href="services.html" class="news-readmore">
+
+                    Read More
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- THIRD NEWS CARD -->
+
+    <div class="new-container2">
+
+        <div class="news-card2">
+
+            <div class="news-image2">
+
+                <img src="company4.png" class="image4" alt="Haulage Services">
+
+                <span class="news-category2">
+                    Company Highlight
+                </span>
+
+            </div>
+
+            <div class="news-content2">
+
+                <h2>
+                    Supporting Efficient<br>
+					Cargo Movement
+                </h2>
+
+				<div class="news-date2">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                    <span>28 May 2026</span>
+
+                </div>
+
+                <p>
+                    Learn more about our transportation<br>
+					capabilities and cargo-handling solutions<br>
+					to keep your supply chain moving.
+                </p>
+
+                <a href="company-highlight.html" class="news-readmore">
+
+                    Read More
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+	<div class="new-container2">
+
+        <div class="news-card2">
+
+            <div class="news-image2">
+
+                <img src="company5.png" alt="Haulage Services">
+
+                <span class="news-category2">
+                    Industry Insights
+                </span>
+
+            </div>
+
+            <div class="news-content2">
+
+                <h2>
+                    Shipping Gazette eBook
+                </h2>
+
+				<div class="news-date2">
+
+                    <i class="fa-regular fa-calendar-days"></i>
+
+                    <span>Industry Publication</span>
+
+                </div>
+
+                <p>
+                    Explore the latest shipping news
+					global freight market developments
+					and logistics industry insights<br>
+					through Shipping Gazette.
+                </p>
+
+                <a href="https://ebook.shippingazette.com/"
+				   target="_blank"
+				   rel="noopener noreferrer"
+				   class="publication-button">
+
+                    Read Publication
+
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+					
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+	</div>
+
+	<div id ="wrapper8">
+	<div class="imagecontent1">
+		<img src="QUAYwhitelogo.png" alt="logo123">
+	<div class="content1">
+		<b><a href="mailto:quaygroup@quaylog.com.my?subject=Enquiry%20to%20QUAY">quaygroup@quaylog.com.my</a></b>
+		<b><a href="tel:+0330033756">+03-30033756</b></a>
+		<p>VA-01-03A,No.1, Jalan Setia Murni U13/51,Setia<br>Alam,40170 Shah Alam,Selangor,Malaysia.</p>
+	</div>
+	<div class="content2">
+		<h1>Online Tools</h1>
+		<a href="book.html">Book</a>
+		<a href="quote.html">Get a quote</a>
+	</div>
+	<div class="content3">
+		
+		<h1>Our Services</h1>
+		<a href="services.html">Sea Freight</a>
+		<a href="services.html">Air Freight</a>
+		<a href="services.html">Custom Clearance</a>
+		<a href="services.html">Haulage & Transportation</a>
+		<a href="services.html">Project Cargo</a>
+		<a href="services.html">Warehouse</a>
+		
+	</div>
+	<div class="content4">
+	<h1>Quick link</h1>
+		<a href="services.html">Services</a>
+		<a href="news.html">News</a>
+		<a href="about.html">About QUAY</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="content5">
+	<p>QUAY Global Logistics<i class="fa fa-copyright"></i> All right reserved</p>
+	</div>
+</div>
+</div>
+
+</body>
+</html>
