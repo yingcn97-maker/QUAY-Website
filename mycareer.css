@@ -1,0 +1,761 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: white;
+  zoom:60%;
+}
+
+html,body
+{
+	width: 100%;
+	height:100%;
+	margin:0;
+	padding:0;
+	overflow-x: hidden;
+	overflow-y: auto;
+}
+
+
+/* =========================
+   Hero image container
+   ========================= */
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 1100px;
+  overflow: hidden;
+}
+
+.container > img {
+  width: 100%;
+  height: 1100px;
+  display: block;
+  object-fit: cover;
+  object-position: center 30%;
+  
+  transform: translateY(95px);
+}
+
+.blue-circle
+{
+	position: absolute;
+	top: -150px;
+	left: -150px;
+	width: 950px;
+	height: 700px;
+	background-color: #1f3057;
+	border-radius: 50%;
+	
+	z-index: 1;
+}
+
+
+.text {
+    position: absolute;
+    top: 200px;
+    left: 100px;
+
+    z-index: 2;
+}
+
+.text h1 {
+	font-size: 60px;
+    color: white;
+	position: relative;
+	left: -20px;
+	top: 10px; 
+	font-family: 'Poppins', sans-serif;
+	
+}
+
+.text p {
+	font-size: 30px;
+    color: white;
+	position: relative;
+	left: -10px;
+	top: -10px;
+}
+
+
+/* =========================
+   Horizontal Navigation Bar
+   ========================= */
+.header {
+    width: 100%;
+    background-color: white;
+    position: absolute;
+	top: 0;
+	left: 0;
+    z-index: 100;
+}
+
+.top-header {
+    height: 110px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 48px;
+}
+
+
+
+/* =========================
+   Navigation links
+   ========================= */
+
+.logo img
+{
+	width: 140px;
+	height: auto;
+	position: relative;
+	top: 13px;
+	left: -8px;
+}
+
+/* RIGHT MENU */
+
+.right-menu {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.right-menu a{
+  position: relative;
+  top: 90px;
+  left: 30px;
+  gap: 14px;
+  padding: 30px 30px;
+  font-size: 30px;
+  min-width: 200px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.top-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 12px;
+    text-decoration: none;
+    color: #111;
+    font-size: 17px;
+
+    position: relative;
+    transform: translate(435px,-80px);  
+}
+
+.top-link i {
+    font-size: 23px;
+}
+
+
+.top-link:hover {
+    color: #063b91;
+}
+
+
+/* BLUE BUTTON */
+
+.blue-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 95px;
+    height: 40px;
+
+    background-color: #073ca6;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    margin-left: 0;
+}
+
+
+.blue-button:hover {
+    background-color: #002d80;
+}
+
+
+
+/* ================= NAVIGATION ================= */
+
+.navigation {
+    height: 85px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 43px;
+
+    padding: 0 48px;
+}
+
+
+.navigation a {
+    position: relative;
+
+    text-decoration: none;
+
+    color: #111;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+.navigation a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -10px;
+
+    width: 0;
+    height: 3px;
+
+    background-color: #073ca6;
+
+    transition: 0.3s;
+}
+
+
+.navigation a:hover::after {
+    width: 100%;
+}
+
+/* =========================
+   BIG LOGISTICS TEXT
+   ========================= */
+
+.logistics-text h1 {
+  position: relative;
+
+  top: 46px;
+  left: 50px;
+  
+}
+
+.logistics-text p {
+  position: relative;
+
+  top: 46px;
+  left: 50px;
+  
+}
+
+.customer-login-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: 999999;
+    align-items: center;
+    justify-content: center;
+}
+
+.customer-login-box {
+    position: relative;
+    width: 90%;
+    max-width: 420px;
+    padding: 40px 30px;
+    background: #FFFFFF;
+    border-top: 5px solid #A7834D;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.customer-login-box h2 {
+    color: #1B2852;
+    font-size: 22px;
+    margin: 0 0 15px;
+}
+
+.customer-login-box p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.customer-login-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    border: none;
+    background: transparent;
+    font-size: 30px;
+    cursor: pointer;
+    color: #1B2852;
+}
+
+.customer-login-btn {
+    width: 100%;
+    padding: 14px;
+    background: #1B2852;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.customer-login-btn:hover {
+    background: #A7834D;
+}
+
+.customer-login-register {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.customer-login-register a {
+    color: #A7834D;
+    font-weight: bold;
+}
+
+/* FIX REGISTER HERE POSITION */
+
+.customer-login-register {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 25px;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.customer-login-register a {
+    position: static !important;
+    top: auto !important;
+	
+    left: auto !important;
+    transform: none !important;
+    display: inline !important;
+    min-width: 0 !important;
+    width: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    font-size: 16px !important;
+    color: #A7834D;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+#wrapper
+{
+	width: 100%;
+	min-height: 430px;
+	background-color: #1f3057;
+	position: relative;
+	top: 0;
+	padding: 50px 40px;
+}
+
+.career
+{
+    position: absolute;
+    top: 200px;
+    left: 100px;
+
+    z-index: 2;
+}
+
+.career h1
+{
+	font-size: 30px;
+	color: #E6C477;
+	position: relative;
+	top: -165px;
+	left: -50px;
+}
+
+.career h2
+{
+	font-size: 60px;
+	color: white;
+	position: relative;
+	top: -155px;
+	left: -50px;
+	font-weight: 700;
+}
+
+.career p
+{
+	font-size: 25px;
+	color: white;
+	position: relative;
+	top: -155px;
+	left: -40px;
+}
+
+.exploreo
+{
+	display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    align-self: flex-start;
+
+    gap: 25px;
+    padding: 22px 30px;
+
+    background-color: #B29433;
+
+    color: white;
+   
+	border-radius: 20px;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+	
+	position: relative;
+	top: -150px;
+	left: -50px;
+}
+
+.exploreo:hover {
+     background: linear-gradient(
+        110deg,
+        #C49346,
+        #E6C477
+    );
+
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(167, 131, 77, 0.3);
+}
+
+#wrapper1
+{
+	width: 100%;
+	min-height: 3000px;
+	background-color: white;
+	position: relative;
+	top: 0;
+	padding: 50px 40px;
+}
+
+.career1
+{
+	position: absolute;
+    top: 200px;
+    left: 100px;
+
+    z-index: 2;
+}
+
+.career1 h1
+{
+	color: #B29433;
+	font-size: 25px;
+	position: relative;
+	top: -20px;
+	left: -50px;
+}
+
+.career1 h2
+{
+	color: #1f3057;
+	font-size: 60px;
+	position: relative;
+	top: -30px;
+	left: -55px;
+}
+
+.career1 p
+{
+	color: #1f3057;
+	font-size: 30px;
+	position: relative;
+	top: -30px;
+	left: -52px;
+}
+
+.career1 img
+{
+	width: 1000px;
+    height: 660px;
+
+    position: relative;
+    left: 940px;  
+    top: -460px;  
+	border-radius: 20px;
+}
+
+.horinzontol-line
+{
+	width: 100%;
+	height: 4px;
+	background-color: #eff0f0;
+	border: none;
+	margin: 30px auto;
+	position: relative;
+	top: 740px;
+}
+
+.word1 h1
+{
+	font-size: 50px;
+	position: relative;
+	top: 770px;
+	left: 845px;
+}
+
+.career-icon
+{
+	position: relative;
+	top: 900px;
+	left: 80px;
+	color: #B29433;
+	width: 150px;
+	height: 150px;
+}
+
+.team-icon
+{
+	position: relative;
+	top: 630px;
+	left: 700px;
+	color: #B29433;
+	width: 150px;
+	height: 150px;
+}
+
+.word1 h2
+{
+	position: relative;
+	top: 900px;
+	left: 50px;
+	font-size: 50px;
+}
+
+.word1 h3
+{
+	position: relative;
+	top: 645px;
+	left: 675px;
+	font-size: 50px;
+}
+
+.global-icon
+{
+	position: relative;
+	top: 400px;
+	left: 1300px;
+	color: #B29433;
+	width: 150px;
+	height: 150px;
+}
+
+.learning-icon
+{
+	position: relative;
+	top: 130px;
+	left: 1800px;
+	color: #B29433;
+	width: 150px;
+	height: 150px;
+}
+
+.word1 h4
+{
+	position: relative;
+	top: 400px;
+	left: 1200px;
+	font-size: 50px;
+}
+
+.word1 h5
+{
+	position: relative;
+	top: 150px;
+	left: 1760px;
+	font-size: 50px;
+}
+
+.horinzontol-line1
+{
+	width: 100%;
+	height: 4px;
+	background-color: #eff0f0;
+	border: none;
+	margin: 30px auto;
+	position: relative;
+	top: 220px;
+}
+
+.word2 h1
+{
+	color: #1f3057;
+	font-size: 60px;
+	position: relative;
+	top: 270px;
+	left: 730px;
+	font-weight: 600;
+}
+
+.word2 p
+{
+	color: grey;
+	font-size: 30px;
+	position: relative;
+	top: 260px;
+	left: 850px;
+}
+
+.job-container
+{
+    width: 100%;
+    padding: 30px 40px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.job-card
+{
+    width: 105%;
+    padding: 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+
+    background-color: white;
+    border: 2px solid #E0E0E0;
+    border-radius: 25px;
+
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+	
+	position: relative;
+    top: 240px;
+	left: -40px;
+}
+
+/* Job title */
+
+.job-info h2
+{
+    font-size: 40px;
+    font-weight: 600;
+    color: #1B2852;
+    margin: 0 0 15px;
+}
+
+/* Job location and employment type */
+
+.job-info p
+{
+    font-size: 35px;
+    font-weight: 400;
+    color: #666666;
+    margin: 0;
+}
+
+/* View Details button */
+
+.job-button
+{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #1B2852;
+    color: white;
+
+    padding: 25px 30px;
+    border-radius: 20px;
+
+    font-size: 30px;
+    font-weight: 400;
+    text-decoration: none;
+    white-space: nowrap;
+
+    transition: 0.3s ease;
+}
+
+/* Button hover effect */
+
+.job-button:hover
+{
+    background-color: #A7834D;
+    color: white;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px)
+{
+    .job-card
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+
+    .job-info h2
+    {
+        font-size: 26px;
+    }
+
+    .job-info p
+    {
+        font-size: 20px;
+    }
+
+    .job-button
+    {
+        font-size: 20px;
+        padding: 15px 25px;
+    }
+}
+
+#wrapper2
+{
+	width: 100%;
+	min-height: 440px;
+	background-color: #1f3057;
+	position: relative;
+	top: -200px;
+	padding: 50px 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
