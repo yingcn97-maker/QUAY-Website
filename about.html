@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About QUAY</title>
+<link rel="stylesheet" href="myabout.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header class= "header">
+	
+	<div class= "top-header">
+	
+	 <!-- LOGO -->
+        <div class="logo">
+            <img src="imagelogo.png" alt="logo">
+        </div>
+	
+	<!-- RIGHT MENU -->
+            <div class="right-menu">
+			
+			<a href="#" class="top-link">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </a>
+
+                <a href="#" class="top-link" onclick="openCustomerLogin(event)">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Login</span>
+                </a>
+				
+				
+				<div id="customerLoginPopup" class="customer-login-overlay">
+
+   <div class="customer-login-box">
+
+        <button type="button"
+                class="customer-login-close"
+                onclick="closeCustomerLogin()">
+            &times;
+        </button>
+
+        <h2>QUAY GLOBAL LOGISTICS</h2>
+        <p>Customer Login</p>
+
+        <form action="customer_login.php" method="GET">
+            <button type="submit" class="customer-login-btn">
+                Continue to Customer Login
+            </button>
+        </form>
+
+        <div class="customer-login-register">
+            New customer?
+            <a href="customer_register.php">Register Here</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openCustomerLogin(event) {
+    if (event) event.preventDefault();
+
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "flex";
+    } else {
+        alert("Customer login popup not found.");
+    }
+}
+
+function closeCustomerLogin() {
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
+</script>
+
+                <a href="contact.html" class="blue-button">
+                    Quote
+                </a>
+
+            </div>
+
+        </div>
+	
+	<!-- SECOND ROW -->
+        <nav class="navigation">
+
+            <a href="services.html">Services</a>
+
+            <a href="news.html">News</a>
+
+            <a href="about.html">About Quay</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+    </header>
+
+<div id="wrapper1">
+	<div class="text">
+	<h1>OUR COMPANY</h1>
+	<h2 class="quay-title">Quay Global Logistics</h2>
+	<p>
+	Quay Global Logistics is built on more than 25 years of logistics<br>
+	experience, giving us a strong foundation in freight operations,<br>
+	international shipping and the practical challenges businesses face<br>
+	when moving goods across borders.
+	</p>
+	<p>
+	Over the years, we have built strong relationships with carriers and<br> 
+	logistics partners around the world. Combined with our experience,<br>
+	these connections help us find practical shipping options and<br>
+	competitive rates based on the requirements of each shipment.
+	</p>
+	<p>
+	We work with SMEs, manufacturers, exporters, importers and trading<br>
+	companies across a range of industries, including timber, FMCG,<br>
+	palm oil, commodities and international trading.
+	</p>
+	<p>
+	Our services cover sea freight, air freight, customs clearance, haulage<br>
+	and transportation, giving our clients a dedicated logistics partner<br>
+	to coordinate their shipping journey.
+	</p>
+	<img src="b1.png" class="image1" alt="im">
+</div>
+</div>
+
+<div id ="wrapper3">
+	<div class="our">
+	<div class="our-icon">
+	<img src="binoculars.png" class="our-icon" alt="icon">
+	<h1>Our Vision</h1>
+	<br>
+	<p>To be a key logistics partner<br>
+	connecting businesses to global trade.
+	</p>
+	<div class="horizontal-line"></div>
+	</div>
+	
+	<div class="mission">
+	<img src="target.png" class="mission" alt="vtarget">
+	<h1>Our Mission</h1>
+	<br>
+	<p>To deliver reliable shipping solutions<br>
+	through our strong connected network.
+	</p>
+	<div class="horizontal-line1"></div>
+	</div>
+	
+	<div class="values">
+	<img src="diamond.png" class="values" alt="vvalues">
+	<h1>Our Values</h1>
+	<p>QUAY to Success</p>
+	</div>
+
+<section class="quay-values">
+	<div class="value-container">
+	
+    <div class="value-box">
+        <div class="value-circle">Q</div>
+            <h3>Quality</h3>
+            <p>in every shipment<br>and service we handle.</p>
+        </div>
+
+        <div class="value-box">
+            <div class="value-circle">U</div>
+            <h3>Understanding</h3>
+            <p>the unique needs<br>of every client.</p>
+        </div>
+
+        <div class="value-box">
+            <div class="value-circle">A</div>
+            <h3>Accessibility</h3>
+            <p>through our strong<br>connected network.</p>
+        </div>
+
+        <div class="value-box">
+            <div class="value-circle">Y</div>
+            <h3>Your global trade</h3>
+            <p>made simple.</p>
+        </div>
+    </div>
+</section>
+
+</div>
+</div>
+
+
+<div id="wrapper2">
+	<div class="QUAY">
+		<img src="background123.png" class="QUAY" alt="bQUAY">
+		<h1>THE MEANING BEHIND</h1>
+		<h2>Quay</h2>
+		<p>Quay, pronounced “key” /kiː/, is a word rooted in the world<br>
+		of shipping. A quay is a structure alongside the water where<br>
+		vessels berth and cargo is loaded, unloaded and transferred<br>
+		between land and sea. It is a place where journeys connect,<br>
+		cargo changes hands and trade moves from one stage to the next.
+		</p>
+		<div class="vertical-line"></div>
+		<p class="description">That idea is at the heart of<br> Quay Global Logistics.</p>
+		<p class="description1">We connect businesses with the routes, carriers, partners<br>
+		and freight services they need to move their cargo across<br>
+		borders.Because we believe good logistics is more than moving<br>
+		goods from one place to another. It is about creating the right<br>
+		connections that keep business and global trade moving forward.
+	</div>
+</div>
+</body>
+
+<div id ="wrapper6">
+	<div class="imagecontent1">
+		<img src="QUAYwhitelogo.png" alt="logo123">
+	<div class="content1">
+		<b><a href="mailto:quaygroup@quaylog.com.my?subject=Enquiry%20to%20QUAY">quaygroup@quaylog.com.my</a></b>
+		<b><a href="tel:+0330033756">+03-30033756</b></a>
+		<p>VA-01-03A,No.1, Jalan Setia Murni U13/51,Setia<br>Alam,40170 Shah Alam,Selangor,Malaysia.</p>
+	</div>
+	<div class="content2">
+		<h1>Online Tools</h1>
+		<a href="book.html">Book</a>
+		<a href="quote.html">Get a quote</a>
+	</div>
+	<div class="content3">
+		
+		<h1>Our Services</h1>
+		<a href="services.html">Sea Freight</a>
+		<a href="services.html">Air Freight</a>
+		<a href="services.html">Custom Clearance</a>
+		<a href="services.html">Haulage & Transportation</a>
+		<a href="services.html">Project Cargo</a>
+		<a href="services.html">Warehouse</a>
+		
+	</div>
+	<div class="content4">
+	<h1>Quick link</h1>
+		<a href="services.html">Services</a>
+		<a href="news.html">News</a>
+		<a href="about.html">About QUAY</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="content5">
+	<p>QUAY Global Logistics<i class="fa fa-copyright"></i> All right reserved</p>
+	</div>
+</div>
+</div>
