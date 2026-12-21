@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QUAY</title>
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="myCompany1.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+
+<!-- =========================
+     Hero section
+     ========================= -->
+
+<div class="container">
+
+  <!-- Cargo ship image -->
+  <img src="QUAYS.png" alt="Cargo1">
+
+
+  <!-- =========================
+       HORIZONTAL NAVIGATION
+       ========================= -->
+
+	<header class= "header">
+	
+	<div class= "top-header">
+	
+	 <!-- LOGO -->
+        <div class="logo">
+            <img src="imagelogo.png" alt="logo">
+        </div>
+	
+	<!-- RIGHT MENU -->
+            <div class="right-menu">
+			
+			<a href="#" class="top-link">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </a>
+
+                <a href="#" class="top-link" onclick="openCustomerLogin(event)">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Login</span>
+                </a>
+				
+				<div id="customerLoginPopup" class="customer-login-overlay">
+
+   <div class="customer-login-box">
+
+        <button type="button"
+                class="customer-login-close"
+                onclick="closeCustomerLogin()">
+            &times;
+        </button>
+
+        <h2>QUAY GLOBAL LOGISTICS</h2>
+        <p>Customer Login</p>
+
+        <form action="customer_login.php" method="GET">
+            <button type="submit" class="customer-login-btn">
+                Continue to Customer Login
+            </button>
+        </form>
+
+        <div class="customer-login-register">
+            New customer?
+            <a href="customer_register.php">Register Here</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openCustomerLogin(event) {
+    if (event) event.preventDefault();
+
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "flex";
+    } else {
+        alert("Customer login popup not found.");
+    }
+}
+
+function closeCustomerLogin() {
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
+</script>
+
+                <a href="contact.html" class="blue-button">
+                    Quote
+                </a>
+
+            </div>
+
+        </div>
+	
+	<!-- SECOND ROW -->
+        <nav class="navigation">
+
+            <a href="services.html">Services</a>
+
+            <a href="news.html">News</a>
+
+            <a href="about.html">About Quay</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+    </header>
+   
+<div class="blue-circle"></div>
+<div class="text">
+	<h1>Go Global with QUAY</h1>
+	<p>We provide all-in-one logistics<br>
+	   solutions to make international<br>
+	   shipping simple for your business.
+	</p>
+</div>
+</div>
+
+<div id="wrapper">
+	 <div class="achievement-title">
+		<h2>Our Achievements Made Us</h2>
+		<div class="title-bottom">
+			<span class="gold-line"></span>
+			<h3>Well Known Through</h3>
+			<span class="gold-line"></span>
+	</div>
+	 </div>
+	 <div class="achievement-content">
+	 
+		<div class="achievement-left">
+		
+			<div class="achievement-item">
+			<div class="achievement-icon icon1">
+				<i class="fa-regular fa-calendar-check"></i>
+			</div>
+			
+			<div class="achievement-divider"></div>
+			
+			<div class="achievement-text">
+				<h2>25+</h2>
+				<p>Years of Experience</p>
+			</div>
+			
+			</div>
+		</div>
+		
+		<div class="achievement-item">
+			<div class="achievement-icon icon2">
+				<i class="fa-solid fa-users"></i>
+			</div>
+			
+			<div class="achievement-divider divider-users"></div>
+			
+			<div class="achievement-text">
+				<h3>1000+</h3>
+				<p class="users-text">Clients Served</p>
+			</div>
+		</div>	
+		
+		<div class="achievement-center">
+			<img src="bluecontainer.png" alt="Shipping Container">
+		</div>
+			
+		<div class="achievement-right">
+		
+		<div class="achievement-item">
+			<div class="achievement-icon icon3">
+				<i class="fa-solid fa-globe" style="font-size:70px; color:#B29433; position: relative; left: 1450px; top: -825px;"></i>
+			</div>
+			
+		<div class="achievement-divider divider-globe"></div>
+			
+		<div class="achievement-text">
+			<h4>180+</h4>
+			<p class="countries-text">Countries Connected</p>
+		</div>
+	</div>
+	
+	<div class="achievement-item">
+			<div class="achievement-icon icon4">
+				<i class="fa-solid fa-truck" style="font-size:70px; color:#B29433; position: relative; left: 1463px; top: -790px;"></i>
+			</div>
+	
+	<div class="achievement-divider divider-truck"></div>
+	
+		<div class="achievement-text">
+			<h5>50+</h5>
+			<p class="carrier-text">Carrier Network</p>
+		</div>
+	</div>
+	</div>
+	</div>
+</div>
+</div>
+
+
+<!-- NEXT SECTION -->
+<div id="wrapper1">
+
+  <!-- =========================
+       LEFT COLUMN
+       ========================= -->
+  <div class="customer-section">
+
+    <!-- Existing Customer -->
+    <div class="request">
+
+      <h1>Contact Our Team</h1>
+      <p>
+        Speak with our logistics specialists.
+      </p>
+
+    </div>
+
+
+    <!-- New Customer -->
+    <div class="office">
+	  <i class="fa-solid fa-phone"></i>
+      <h1>Office</h1>
+      <p>
+        03-3003 3756
+      </p>
+	
+	<i class="fa-solid fa-envelope"></i>
+	<h1>Email</h1>
+	
+      <p>
+        quaygroup@quaylog.com.my
+      </p>
+
+	<i class="fa-solid fa-location-dot"></i>
+	<h1>Visit</h1>
+      <p>
+        VA-01-03A, Jalan Setia Murni<br> U13/51,
+		Setia Alam,<br>40170 Shah Alam, Selangor
+      </p>
+
+    </div>
+
+  </div>
+
+
+  <!-- =========================
+       MIDDLE COLUMN
+       ========================= -->
+  <div class="quote-section" id="quote">
+
+    <h1>Your Logistics Journey Starts Here</h1>
+
+    <!-- Freight buttons -->
+    <div class="request-quote-card">
+		<i class="fa-solid fa-clipboard-list request-quote-icon"></i>
+		
+		<h2>Request a Quote</h2>
+		
+		<p>
+			Get competitive freight rates and 
+			customised logistics solutions tailored 
+			to your business.
+		</p>
+		
+		<a href="contact.html" class="get-quote-btn">
+			Get a quote
+			<i class="fa-solid fa-arrow-right"></i>
+		</a>
+	</div>
+    </div>
+
+
+<!-- =========================
+     RIGHT COLUMN
+     ========================= -->
+<div class="shipment-section">
+
+    <!-- Track -->
+    <div class="track-section">
+
+        <h1>Track your shipment</h1>
+
+        <p>Track your shipment directly through
+		   the official Maersk website using your
+		   Bill of Lading or container number.
+		</p>
+
+        <div class="track-button">
+            <button type="button" onclick="trackShipment()">
+                Track with Maersk
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- Help -->
+    <div class="help-section">
+
+      <h1>Need help?</h1>
+
+      <p>
+        Chat our virtual assistant, and get the help
+        you need right away.
+      </p>
+
+      <div class="chat-button">
+        <button onclick="openChatbot()">
+          <i class="fa fa-comments-o"></i>
+          Ask our chatbot
+        </button>
+      </div>
+</div>
+	<script>
+
+/* =========================
+   FREIGHT SELECTION
+   ========================= */
+
+function selectFreight(button) {
+
+  const buttons =
+    document.querySelectorAll(".freight-button");
+
+  buttons.forEach(function(btn) {
+
+    btn.classList.remove("active");
+
+  });
+
+  button.classList.add("active");
+
+}
+
+
+/* =========================
+   LOGIN
+   ========================= */
+
+function login() {
+
+  alert("Login page");
+
+}
+
+
+/* =========================
+   REGISTER
+   ========================= */
+
+function registerUser() {
+
+  alert("Registration page");
+
+}
+
+
+/* =========================
+   GET QUOTE
+   ========================= */
+
+async function getQuote() {
+
+    // Prevent multiple submissions
+    const quoteButton = document.querySelector(
+        ".quote-bottom button"
+    );
+
+    if (quoteButton.disabled) return;
+
+    // Get customer information
+    const customer_name =
+        document.getElementById("customer_name").value.trim();
+
+    const company_name =
+        document.getElementById("company_name").value.trim();
+
+    const contact =
+        document.getElementById("contact").value.trim();
+
+    const origin =
+        document.getElementById("origin").value;
+
+    const destination =
+        document.getElementById("destination").value;
+
+    const cargo_details =
+        document.getElementById("cargo_details").value.trim();
+
+    // Get selected freight type
+    const activeFreight =
+        document.querySelector(".freight-button.active");
+
+    const freight_type = activeFreight
+        ? activeFreight.textContent.trim()
+        : "";
+
+    // Validate fields
+    if (
+        !customer_name ||
+        !company_name ||
+        !contact ||
+        !freight_type ||
+        !cargo_details ||
+        origin === "Select Location" ||
+        destination === "Select Location"
+    ) {
+        alert("Please complete all quotation fields.");
+        return;
+    }
+
+    // Prepare form data
+    const formData = new FormData();
+
+    formData.append("customer_name", customer_name);
+    formData.append("company_name", company_name);
+    formData.append("contact", contact);
+    formData.append("freight_type", freight_type);
+    formData.append("origin", origin);
+    formData.append("destination", destination);
+    formData.append("cargo_details", cargo_details);
+
+    quoteButton.disabled = true;
+
+    try {
+
+        const response = await fetch("submit_quote.php", {
+            method: "POST",
+            body: formData,
+            credentials: "same-origin"
+        });
+
+        const result = await response.json();
+
+        if (response.ok && result.success) {
+
+			sessionStorage.removeItem("quay_pending_quote");
+            alert("Quotation submitted successfully!");
+
+            window.location.href = "customer_dashboard.php";
+
+        } else {
+
+            if (response.status === 401) {
+
+    // Save quotation details temporarily
+    sessionStorage.setItem(
+        "quay_pending_quote",
+        JSON.stringify({
+            customer_name,
+            company_name,
+            contact,
+            freight_type,
+            origin,
+            destination,
+            cargo_details
+        })
+    );
+
+    alert("Please log in before submitting a quotation.");
+
+    window.location.href =
+        "customer_login.php?return_to=quote";
+}
+			else {
+		alert(result.message || "Quotation submission failed.");
+		}
+
+        }
+
+    } catch (error) {
+
+        console.error("Quotation error:", error);
+        alert("Unable to submit quotation. Please try again.");
+
+    } finally {
+
+        quoteButton.disabled = false;
+
+    }
+}
+
+
+/* =========================
+   TRACK SHIPMENT
+   ========================= */
+
+function trackShipment() {
+
+    window.open(
+	"https://www.maersk.com/tracking/",
+	"_blank",
+	"noopener,noreferrer"
+	);
+}
+
+/* =========================
+   CHATBOT
+   ========================= */
+
+function openChatbot() {
+
+  alert("Opening virtual assistant...");
+
+}
+
+</script>
+    </div>
+
+  </div>
+
+</div>
+
+
+<section class="services-section">
+
+<div class="background-overlay"></div>
+
+
+<div class="services-content">
+
+<h6>Our Integrated Solutions
+	<br>
+</h6>
+
+<p class="description">
+	Keep your shipping simple with one team coordinating your freight from booking to deliver.
+</p>
+</div>
+
+
+<div class="slider-section">
+  
+<div class="service-slider" id="servicesSlider">
+
+<div class="service-card">
+  <img src="shipfreight2.png" alt="1">
+
+  <div class="card-content">
+  
+  <div class="service-icon">
+		<i class="fa fa-ship"></i>
+  </div>
+  
+  <h2>Sea Freight</h2>
+  <p>Cost-Effective.Worldwide.</p>
+
+  <button class="card-arrow" onclick="window.location.href='services.html'">
+	<i class="fa fa-chevron-right"></i>
+  </button>
+  </div>
+</div>
+
+<div class="service-card">
+	<img src="airfreight1.png" alt="2">
+	
+	<div class="card-content">
+	<div class="service-icon">
+		<i class="fa fa-plane"></i>
+	</div>
+	
+	<h2>Air Freight</h2>
+	<p>Fast.Reliable.Global Reach.</p>
+	
+	<button class="card-arrow" onclick="window.location.href='services.html'">
+		<i class="fa fa-chevron-right"></i>
+	</button>
+</div>
+</div>
+
+<div class="service-card">
+	<img src="custom.png" alt="3">
+
+<div class="card-content">
+	<div class="service-icon">
+		<i class="fa fa-file-text"></i>
+	</div>
+	
+	<h2>Custom Clearance</h2>
+	<p>Smooth,Compliant.Hassle-Free.</p>
+	
+	<button class="card-arrow" onclick="window.location.href='services.html'">
+		<i class="fa fa-chevron-right"></i>
+	</button>
+</div>
+</div>
+
+<div class="service-card">
+<img src="Quaylorryy.png" alt="4"> 
+
+<div class="card-content">
+
+<div class="service-icon">
+	<i class="fa fa-truck"></i> 
+</div>
+
+<h2>Haulage & Transportation</h2>
+<p>Flexible.Safe.On Time</p> 
+
+<button class="card-arrow" onclick="window.location.href='services.html'">
+	<i class="fa fa-chevron-right"></i>
+</button>
+
+</div>
+</div>
+
+<div class="service-card">
+<img src="projectcargo11.png" alt="5">
+
+<div class="card-content">
+
+<div class="service-icon">
+	<i class="fa-solid fa-truck-ramp-box"></i>
+</div>
+
+	<h2>Project Cargo & Breakbulk</h2>
+	<p>Heavy.Large.Complex Cargo.</p>
+	
+	<button class="card-arrow" onclick="window.location.href='services.html'">
+		<i class="fa fa-chevron-right"></i>
+	</button>
+	
+</div>
+</div>
+
+<div class="service-card">
+	<img src="warehouse1.png" alt="6">
+	
+<div class="card-content">
+
+<div class="service-icon">
+	<i class="fa-solid fa-warehouse"></i>
+</div>
+	<h2>Warehouse & Storage</h2>
+	<p>Secure.Flexible.Scalable.</p>
+	
+	<button class="card-arrow" onclick="window.location.href='services.html'">
+		<i class="fa fa-chevron-right"></i>
+	</button>
+</div>
+</div>
+
+    </div>
+ </div>
+ 
+
+<Right arrow>
+<button class="slider-btn right-btn" onclick="slideServices(1)">
+	<i class="fa fa-chevron-right"></i>
+</button>
+</section>
+</div>
+
+<script>
+function slideServices(direction) {
+
+    const slider = document.querySelector(".service-slider");
+
+    if (!slider) return;
+
+    const card = slider.querySelector(".service-card");
+
+    if (!card) return;
+
+    const gap = 12;
+    const cardWidth = card.offsetWidth + gap;
+
+    slider.scrollBy({
+        left: direction * cardWidth,
+        behavior: "smooth"
+    });
+}
+
+window.addEventListener("load", function () {
+
+    const slider = document.getElementById("servicesSlider");
+
+    if (slider) {
+        slider.scrollLeft = 0;
+    }
+
+});
+
+</script>
+
+
+
+  
+ <script>
+let logisticsPosition = 0;
+
+function slideLogistics(direction) {
+
+  const container =
+    document.getElementById("logisticsContainer");
+
+  const cardWidth = 440;
+
+  const maxPosition =
+    container.scrollWidth - container.clientWidth;
+
+  logisticsPosition += direction * cardWidth;
+
+  if (logisticsPosition < 0) {
+    logisticsPosition = 0;
+  }
+
+  if (logisticsPosition > maxPosition) {
+    logisticsPosition = maxPosition;
+  }
+
+  container.scrollTo({
+    left: logisticsPosition,
+    behavior: "smooth"
+  });
+}
+
+
+/* =========================
+   TOUCHPAD / MOUSE DRAG
+   ========================= */
+
+const logisticsContainer =
+  document.getElementById("logisticsContainer");
+
+let isDragging = false;
+let startX;
+let startScrollLeft;
+
+logisticsContainer.addEventListener("mousedown", function(e) {
+
+  isDragging = true;
+
+  startX = e.pageX - logisticsContainer.offsetLeft;
+
+  startScrollLeft =
+    logisticsContainer.scrollLeft;
+});
+
+
+logisticsContainer.addEventListener("mouseleave", function() {
+
+  isDragging = false;
+
+});
+
+
+logisticsContainer.addEventListener("mouseup", function() {
+
+  isDragging = false;
+
+});
+
+
+logisticsContainer.addEventListener("mousemove", function(e) {
+
+  if (!isDragging) return;
+
+  e.preventDefault();
+
+  const x =
+    e.pageX - logisticsContainer.offsetLeft;
+
+  const walk = (x - startX) * 1.5;
+
+  logisticsContainer.scrollLeft =
+    startScrollLeft - walk;
+
+  logisticsPosition =
+    logisticsContainer.scrollLeft;
+
+});
+
+
+/* =========================
+   TOUCH SCREEN
+   ========================= */
+
+logisticsContainer.addEventListener("touchstart", function(e) {
+
+  startX = e.touches[0].pageX;
+
+  startScrollLeft =
+    logisticsContainer.scrollLeft;
+
+});
+
+
+logisticsContainer.addEventListener("touchmove", function(e) {
+
+  const x = e.touches[0].pageX;
+
+  const walk = (x - startX) * 1.5;
+
+  logisticsContainer.scrollLeft =
+    startScrollLeft - walk;
+
+  logisticsPosition =
+    logisticsContainer.scrollLeft;
+
+});
+
+</script>
+</div>
+</div>
+
+<div class="image-container">
+	<div id="wrapper7">
+	<h6>Quay /ki:/</h6>
+	<h5><b>About QUAY</b></h5>
+	<p>A quay connects land and sea</p>
+	<p>Quay connects businesses to global trade.</p>
+	<div id="wrapper8">
+	<p>Quay Global Logistics is built on more than 25 years of logis-<br>
+	tics experience,giving us a strong foundation in freight ope-<br>
+	rations,international shipping and the practical challenges<br>
+	businesses face when moving goods across borders.
+	</p>
+	</div>
+	<div id="wrapper9">
+	<p>
+	Over the years,we have built strong relationships with ca-<br>
+	rriers and logistics partners around the world.Combined with<br>
+	our experience,these connections help us find practical shipping<br>
+	options and competitive rates based on the requirements<br>
+	of each shipment.
+	</p>
+	</div>
+</div>
+</div>
+
+
+<section class="testimonials">
+
+    <p class="small-title">WHAT OUR CLIENTS SAY</p>
+    <h2>Customer Experiences with QUAY</h2>
+
+    <div class="logistics-slider1">
+
+        <button class="slider-btn1 prev" onclick="slideCustomer(-1)">
+            <i class="fa fa-chevron-left"></i>
+        </button>
+
+        <div class="logistics-container1" id="logisticsContainer1">
+
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <div class="stars">★★★★★</div>
+                <h3>Reliable Logistics Partner</h3>
+                <p>QUAY helped us tackle shipping challenges and overcome difficult supply chain conditions together.</p>
+                <div class="customer">
+                    <strong>Company Name:</strong>
+                    <span> Kayaba</span>
+                </div>
+            </div>
+
+            <div class="review-card featured">
+                <div class="quote-icon">“</div>
+                <div class="stars">★★★★★</div>
+                <h3>Professional Service</h3>
+                <p>QUAY provides professional logistics services and reliable support for our business operations.</p>
+                <div class="customer">
+                    <strong>Company Name:</strong>
+                    <span>Supreme Fame</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <div class="stars">★★★★★</div>
+                <h3>Trusted Support</h3>
+                <p>The QUAY team provides excellent communication and support throughout the shipping process.</p>
+                <div class="customer">
+                    <strong>Company Name:</strong>
+                    <span>Kibing</span>
+                </div>
+            </div>
+
+            <div class="review-card featured">
+                <div class="quote-icon">“</div>
+                <div class="stars">★★★★★</div>
+                <h3>Excellent Communication</h3>
+                <p>QUAY keeps us updated throughout every stage of our logistics process.</p>
+                <div class="customer">
+                    <strong>Company Name:</strong>
+                    <span>Mentakab veneer</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <div class="stars">★★★★★</div>
+                <h3>Quality Logistics Solutions</h3>
+                <p>Our shipments are handled efficiently and delivered according to our requirements.</p>
+                <div class="customer">
+                    <strong>Company Name:</strong>
+                    <span>Sheidtex</span>
+                </div>
+            </div>
+
+            <div class="review-card">
+                <div class="quote-icon">“</div>
+                <div class="stars">★★★★★</div>
+                <h3>Dependable Partner</h3>
+                <p>We can depend on QUAY to manage our logistics requirements professionally.</p>
+                <div class="customer">
+                    <strong>Company Name:</strong>
+                    <span>La Fruta</span>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="slider-btn1 next" onclick="slideCustomer(1)">
+            <i class="fa fa-chevron-right"></i>
+        </button>
+
+    </div>
+</section>
+
+
+ <script>
+
+function slideCustomer(direction) {
+    const container = document.getElementById("logisticsContainer1");
+
+    if (!container) return;
+
+    const card = container.querySelector(".review-card");
+    if (!card) return;
+
+    const gap = 20;
+    const step = card.getBoundingClientRect().width + gap;
+
+    container.scrollBy({
+        left: direction * step * 3,
+        behavior: "smooth"
+    });
+}
+
+
+</script>
+
+</div>
+
+<div id ="wrapper5">
+	<div class="logo-container">
+	<div class="logo-heading">
+		<h1>OUR PARTNERS</h1>
+	</div>
+		<div class="logo-track" id="logoTrack">
+		
+		<div class="logo-item">
+			<img src="dpworld.png" alt="businesslogo">
+		</div>
+	
+		<div class="logo-item">
+			<img src="culines.png" alt="businesslogo1">
+		</div>
+		
+		<div class="logo-item">
+			<img src="evergreen.png" alt="businesslogo2">
+		</div>
+		
+		<div class="logo-item">
+			<img src="Maersk.png" alt="businesslogo3">
+		</div>
+		
+		<div class="logo-item">
+			<img src="emirates.png" alt="businesslogo4">
+		</div>
+		
+		<div class="logo-item">
+			<img src="CMACGM.png" alt="businesslogo5">
+		</div>
+		
+		<div class="logo-item">
+			<img src="OOCL.png" alt="businesslogo6">
+		</div>
+		
+		<div class="logo-item">
+			<img src="HMM.png" alt="businesslogo7">
+		</div>
+		
+		<div class="logo-item">
+			<img src="ONE1.png" alt="businesslogo8">
+		</div>
+		
+		<div class="logo-item">
+			<img src="interasia.png" alt="businesslogo9">
+		</div>
+		
+		<div class="logo-item">
+			<img src="PIL.png" alt="businesslogo10">
+		</div>
+		
+		<div class="logo-item">
+			<img src="wanhai1.png" alt="businesslogo11">
+		</div>
+		
+		<div class="logo-item">
+			<img src="T3ex1.png" alt="businesslogo12">
+		</div>
+		
+		<div class="logo-item">
+			<img src="COSCO.png" alt="businesslogo13">
+		</div>
+		
+		<div class="logo-item">
+			<img src="MSC2.png" alt="businesslogo14">
+		</div>
+		
+		<div class="logo-item">
+			<img src="yangming.png" alt="businesslogo15">
+		</div>
+		
+		<div class="logo-item">
+			<img src="Hapag.png" alt="businesslogo16">
+		</div>
+</div>
+</div>
+
+<script>
+const track = document.getElementById("logoTrack");
+const container = document.querySelector(".logo-container");
+const logos = document.querySelectorAll(".logo-item");
+
+let position = 0;
+
+function moveLogos()
+{
+    const gap = 60;
+    const step = logos[0].offsetWidth + gap;
+
+    const maxMove = track.scrollWidth - container.clientWidth;
+
+    position++;
+
+    let move = position * step;
+
+    // Make sure the final logos 10 and 11 can be seen
+    if (move > maxMove)
+    {
+        move = maxMove;
+    }
+
+    track.style.transform = "translateX(-" + move + "px)";
+
+    // When we reach logo 10 + 11
+    if (move >= maxMove)
+    {
+        setTimeout(function()
+        {
+            position = 0;
+
+            track.style.transition = "none";
+            track.style.transform = "translateX(0)";
+
+            setTimeout(function()
+            {
+                track.style.transition = "transform 0.6s ease";
+            }, 50);
+
+        }, 3000);
+    }
+}
+
+setInterval(moveLogos, 3000);
+</script>
+</div>
+
+<div id="wrapperwhy">
+	<div class="word123">
+		<h1>Why</h1>
+		<h2>QUAY?</h2>
+		<h3>01. All-in-One Logistics</h3>
+		<p>From sea and air freight to customs clearance and haulage, we bring<br> 
+		   essential shipping services together under one logistics partner.
+		</p>
+		<h4>02. Strong Carrier Connections</h4>
+		<p>Established relationships with carriers and logistics partners help us<br>
+		   source competitive shipping options and secure cargo space.
+		</p>
+		<h5>03. Global Search</h5>
+		<p>Connect with international shipping routes and logistics partners to<br>
+		   move cargo across borders and reach global markets.
+		</p>
+		<h6>04. Experience That Matters</h6>
+		<p>Backed by 25+ years of logistics and export experience, we help<br>
+			businesses ship with confidence.</p>
+	</div>
+</div>
+	
+<div id ="wrapper6">
+	<div class="imagecontent1">
+		<img src="QUAYwhitelogo.png" alt="logo123">
+	<div class="content1">
+		<b><a href="mailto:quaygroup@quaylog.com.my?subject=Enquiry%20to%20QUAY">quaygroup@quaylog.com.my</a></b>
+		<b><a href="tel:+0330033756">+03-30033756</b></a>
+		<p>VA-01-03A,No.1, Jalan Setia Murni U13/51,Setia<br>Alam,40170 Shah Alam,Selangor,Malaysia.</p>
+	</div>
+	<div class="content2">
+		<h1>Online Tools</h1>
+		<a href="book.html">Book</a>
+		<a href="quote.html">Get a quote</a>
+	</div>
+	<div class="content3">
+		
+		<h1>Our Services</h1>
+		<a href="services.html">Sea Freight</a>
+		<a href="services.html">Air Freight</a>
+		<a href="services.html">Custom Clearance</a>
+		<a href="services.html">Haulage & Transportation</a>
+		<a href="services.html">Project Cargo</a>
+		<a href="services.html">Warehouse</a>
+		
+	</div>
+	<div class="content4">
+	<h1>Quick link</h1>
+		<a href="services.html">Services</a>
+		<a href="news.html">News</a>
+		<a href="about.html">About QUAY</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="content5">
+	<p>QUAY Global Logistics<i class="fa fa-copyright"></i> All right reserved</p>
+	</div>
+</div>
+</div>
+
+<script>
+function restorePendingQuote() {
+    const savedQuote = sessionStorage.getItem("quay_pending_quote");
+
+    if (!savedQuote) return;
+
+    try {
+        const quote = JSON.parse(savedQuote);
+
+        const fields = [
+            "customer_name",
+            "company_name",
+            "contact",
+            "origin",
+            "destination",
+            "cargo_details"
+        ];
+
+        fields.forEach(function(id) {
+            const field = document.getElementById(id);
+
+            if (field && quote[id] !== undefined) {
+                field.value = quote[id];
+            }
+        });
+
+        document.querySelectorAll(".freight-button").forEach(function(button) {
+            if (button.textContent.trim() === quote.freight_type) {
+                selectFreight(button);
+            }
+        });
+
+        console.log("QUAY quotation restored automatically");
+
+    } catch (error) {
+        console.error("Quotation restoration error:", error);
+    }
+}
+
+if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", restorePendingQuote);
+} else {
+    restorePendingQuote();
+}
+</script>
+	
+</body>
+</html>
