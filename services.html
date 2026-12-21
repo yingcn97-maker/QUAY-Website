@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+<title>Our Solutions</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="mysolutions.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+
+<header class= "header">
+	
+	<div class= "top-header">
+	
+	 <!-- LOGO -->
+        <div class="logo">
+            <img src="imagelogo.png" alt="logo">
+        </div>
+	
+	<!-- RIGHT MENU -->
+            <div class="right-menu">
+			
+			<a href="#" class="top-link">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </a>
+
+                 <a href="#" class="top-link" onclick="openCustomerLogin(event)">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Login</span>
+                </a>
+				
+				
+				<div id="customerLoginPopup" class="customer-login-overlay">
+
+   <div class="customer-login-box">
+
+        <button type="button"
+                class="customer-login-close"
+                onclick="closeCustomerLogin()">
+            &times;
+        </button>
+
+        <h2>QUAY GLOBAL LOGISTICS</h2>
+        <p>Customer Login</p>
+
+        <form action="customer_login.php" method="GET">
+            <button type="submit" class="customer-login-btn">
+                Continue to Customer Login
+            </button>
+        </form>
+
+        <div class="customer-login-register">
+            New customer?
+            <a href="customer_register.php">Register Here</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openCustomerLogin(event) {
+    if (event) event.preventDefault();
+
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "flex";
+    } else {
+        alert("Customer login popup not found.");
+    }
+}
+
+function closeCustomerLogin() {
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
+</script>
+
+                <a href="contact.html" class="blue-button">
+                    Quote
+                </a>
+
+            </div>
+
+        </div>
+	
+	<!-- SECOND ROW -->
+        <nav class="navigation">
+
+            <a href="services.html">Services</a>
+
+            <a href="news.html">News</a>
+
+            <a href="about.html">About Quay</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+    </header>
+	
+	
+<div id="wrapper">
+	<div class="services">
+	<div class="serviceimg">
+		<img src="servicebackground.png" class="serviceimg" alt="s1">
+		<h1>Our</h1>
+		<h2>Services</h2>
+	</div>
+	</div>
+</div>
+
+<div id="wrapper1">
+	<div class="shipp">
+	<div class="word">
+		<img src="serviceship.png" class="shipp" alt="s1">
+		<h1>01</h1>
+		<div class="horizontal-line"></div>
+		<h2>SEA FREIGHT</h2>
+		<p>International sea freight solutions connecting Malaysian <br>
+		   businesses to global markets, with flexible shipping options<br>
+		   for different cargo needs. 
+		</p>
+		<div class="vertical-line"></div>
+		<div class="greybox">
+		
+		<div class="cargo-item">
+			<i class="fa-solid fa-box"></i>
+			<p>FCL & LCL</p>
+		</div>
+		
+		<div class="cargo-item">
+			<i class="fa-solid fa-boxes-stacked"></i>
+			<p>Various cargo types</p>
+		</div>
+		
+		<div class="cargo-item">
+			<i class="fa-solid fa-ship"></i>
+			<p>Competitive rates</p>
+		</div>
+		
+		<div class="cargo-item">
+			<i class="fa-solid fa-clipboard-list"></i>
+			<p>Booking & documentation</p>
+		</div>
+		
+		<div class="cargo-item">
+			<i class="fa-solid fa-location-dot"></i>
+			<p>Cargo tracking & updates</p>
+		</div>
+	</div>
+</div>
+</div>
+</div>
+
+<div id="wrapper2">
+<div class="airfreight">
+	<div class="word1">
+		<h1>02</h1>
+		<div class="horizontal-line1"></div>
+		<h2>AIR FREIGHT</h2>
+		<p>Fast and reliable air freight solutions matched<br>
+		   to your cargo and deadline.We handle air freight<br>
+		   for urgent and high-value cargo, helping you get<br>
+		   your goods to key markets quickly and securely.
+		</p>
+		<img src="serviceairfreight.png" class="airfreight" alt="s1">
+		<div class="vertical-line1"></div>
+		<div class="greybox">
+		<div class="icon-box">
+			<i class="fa-solid fa-plane"></i>
+			<p>General cargo</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-cube"></i>
+			<p>High-value cargo</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-regular fa-clock"></i>
+			<p>Time-sensitive shipments</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-globe"></i>
+			<p>Global air freight network</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-route"></i>
+			<p>End-to-end coordination</p>
+		</div>
+</div>
+</div>
+</div>
+
+<div id="wrapper3">
+	<div class="customm">
+	<div class="word2">
+		<img src="servicecustomss.png" class="custom" alt="cs">
+		<h1>03</h1>
+		<div class="horizontal-line2"></div>
+		<h2>CUSTOMS CLEARANCE</h2>
+		<p>Documents and clearance handled alongside<br>
+		your freight. We assist with import and export<br>
+		customs clearance, ensuring your cargo<br>
+		complies with the necessary regulations.
+		</p>
+		<div class="vertical-line2"></div>
+		
+		<div class="greybox1">
+			<div class="icon-box1">
+				<i class="fa-solid fa-clipboard-list"></i>
+				<p>Import & export clearance</p>
+			</div>
+		
+		<div class="icon-box1">
+			<i class="fa-solid fa-list-check"></i>
+			<p>Documentation preparation</p>
+		</div>
+		
+		<div class="icon-box1">
+			<i class="fa-solid fa-shield-halved"></i>
+			<p>Regulatory compliance</p>
+		</div>
+		
+		<div class="icon-box1">
+			<i class="fa-solid fa-users"></i>
+			<p>Coordination with authorities</p>
+		</div>
+		
+		<div class="icon-box1">
+			<i class="fa-solid fa-gear"></i>
+			<p>Guidance and support</p>
+		</div>
+		
+		</div>
+	</div>
+</div>
+</div>
+
+<div id="wrapper4">
+	<div class="haulage">
+	<div class="word3">
+	<img src="servicehaulage.png" class="haulage" alt="sh">
+		<h1>04</h1>
+		<div class="horizontal-line3"></div>
+		<h2>HAULAGE & <br>TRANSPORTATION</h2>
+		<p>Cargo moved between port, factory and<br>
+		warehouse. We provide haulage and<br>
+		transportation services to move your cargo<br>
+		between ports, factories, warehouses<br>
+		and final destinations.
+		</p>
+		<div class="vertical-line3"></div>
+		
+		<div class="greybox">
+			<div class="icon-box">
+				<i class="fa-solid fa-truck"></i>
+				<p>Container haulage</p>
+			</div>
+			
+			<div class="icon-box">
+			<i class="fa-solid fa-warehouse"></i>
+			<p>Factory & warehouse transport</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-route"></i>
+			<p>Local and cross-border trucking</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-boxes-stacked"></i>
+			<p>Flexible transportation options</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-shield-halved"></i>
+			<p>Safe and timely delivery</p>
+		</div>
+		</div>
+	</div>
+	</div>
+</div>
+
+<div id="wrapper5">
+	<div class="projectcargo">
+	<div class="word4">
+		<img src="serviceprojectcargo.png" class="projectcargo" alt="">
+		<h1>05</h1>
+		<div class="horizontal-line4"></div>
+		<h2>PROJECT CARGO &<br> BREAKBULK</h2>
+		<p>Speacialised handling for oversized, heavy<br>
+		and complex cargo. We work with our<br>
+		partners to plan and coordinae project cargo<br>
+		and breakbulk shipments, providing tailored<br>
+		solutions for unique requirements.
+		</p>
+		<div class="vertical-line4"></div>
+		
+		<div class="greybox">
+			<div class="icon-box">
+				<i class="fa-solid fa-gear"></i>
+				<p>Oversized and heavy cargo</p>
+			</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-box"></i>
+			<p>Project cargo planning</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-users"></i>
+			<p>Specialised handling</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-ship"></i>
+			<p>Global network and partners</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-handshake"></i>
+			<p>End-to-end coordination</p>
+		</div>
+		
+		</div>
+	</div>
+</div>
+</div>
+
+<div id="wrapper6">
+	<div class="warehouse">
+	<div class="word5">
+	<img src="servicewarehouse.png" class="warehouse" alt="ww">
+		<h1>06</h1>
+		<div class="horizontal-line5"></div>
+		<h2>WAREHOUSE & <br>STORAGE</h2>
+		<p>Secure and flexible warehousing solutions<br>
+		to support your supply chain. We provide<br>
+		short-term and long-term storage with<br>
+		efficient inventory management for your cargo.
+		</p>
+		<div class="vertical-line5"></div>
+		
+		<div class="greybox">
+			<div class="icon-box">
+				<i class="fa-solid fa-warehouse"></i>
+				<p>Short-term & long-term storage</p>
+			</div>
+			
+			<div class="icon-box">
+			<i class="fa-solid fa-box-open"></i>
+			<p>Inventory management</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-truck-ramp-box"></i>
+			<p>Cargo handling & consolidation</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-location-dot"></i>
+			<p>Strategic warehouse location</p>
+		</div>
+		
+		<div class="icon-box">
+			<i class="fa-solid fa-shield-halved"></i>
+			<p>Secure and monitored facility</p>
+		</div>
+		</div>
+	</div>
+	</div>
+</div>
+
+<div id="wrapper7">
+	<div class="background">
+		<img src="servicedown2.png" class="background" alt="ba">
+	</div>
+</div>
+
+<div id ="wrapper8">
+	<div class="imagecontent1">
+		<img src="QUAYwhitelogo.png" alt="logo123">
+	<div class="content1">
+		<b><a href="mailto:quaygroup@quaylog.com.my?subject=Enquiry%20to%20QUAY">quaygroup@quaylog.com.my</a></b>
+		<b><a href="tel:+0330033756">+03-30033756</b></a>
+		<p>VA-01-03A,No.1, Jalan Setia Murni U13/51,Setia<br>Alam,40170 Shah Alam,Selangor,Malaysia.</p>
+	</div>
+	<div class="content2">
+		<h1>Online Tools</h1>
+		<a href="book.html">Book</a>
+		<a href="quote.html">Get a quote</a>
+	</div>
+	<div class="content3">
+		
+		<h1>Our Services</h1>
+		<a href="services.html">Sea Freight</a>
+		<a href="services.html">Air Freight</a>
+		<a href="services.html">Custom Clearance</a>
+		<a href="services.html">Haulage & Transportation</a>
+		<a href="services.html">Project Cargo</a>
+		<a href="services.html">Warehouse</a>
+		
+	</div>
+	<div class="content4">
+	<h1>Quick link</h1>
+		<a href="services.html">Services</a>
+		<a href="news.html">News</a>
+		<a href="about.html">About QUAY</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="content5">
+	<p>QUAY Global Logistics<i class="fa fa-copyright"></i> All right reserved</p>
+	</div>
+</div>
+</div>
+
+
+	
+</body>
+</html>
+
+
+
+
+
+
