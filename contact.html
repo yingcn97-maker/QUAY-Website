@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+<title>Contact Us</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="mycontact.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class= "header">
+	
+	<div class= "top-header">
+	
+	 <!-- LOGO -->
+        <div class="logo">
+			<img src="imagelogo.png" alt="logo">
+        </div>
+	
+	<!-- RIGHT MENU -->
+            <div class="right-menu">
+			
+			<a href="#" class="top-link">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <span>Search</span>
+                </a>
+
+                 <a href="#" class="top-link" onclick="openCustomerLogin(event)">
+                    <i class="fa-regular fa-circle-user"></i>
+                    <span>Login</span>
+                </a>
+				
+			
+			<div id="customerLoginPopup" class="customer-login-overlay">
+
+   <div class="customer-login-box">
+
+        <button type="button"
+                class="customer-login-close"
+                onclick="closeCustomerLogin()">
+            &times;
+        </button>
+
+        <h2>QUAY GLOBAL LOGISTICS</h2>
+        <p>Customer Login</p>
+
+        <form action="customer_login.php" method="GET">
+            <button type="submit" class="customer-login-btn">
+                Continue to Customer Login
+            </button>
+        </form>
+
+        <div class="customer-login-register">
+            New customer?
+            <a href="customer_register.php">Register Here</a>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openCustomerLogin(event) {
+    if (event) event.preventDefault();
+
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "flex";
+    } else {
+        alert("Customer login popup not found.");
+    }
+}
+
+function closeCustomerLogin() {
+    const popup = document.getElementById("customerLoginPopup");
+
+    if (popup) {
+        popup.style.display = "none";
+    }
+}
+</script>
+
+                <a href="contact.html" class="blue-button">
+                    Quote
+                </a>
+
+            </div>
+
+        </div>
+	
+	<!-- SECOND ROW -->
+        <nav class="navigation">
+
+            <a href="services.html">Services</a>
+
+            <a href="news.html">News</a>
+
+            <a href="about.html">About Quay</a>
+
+            <a href="contact.html">Contact Us</a>
+
+        </nav>
+
+</header>
+
+<div id="wrapper">
+	<div class="contact">
+		<img src="smilecontact.png" class="contact" alt="cc">
+		<h1>CONTACT US</h1>
+		<div class="text-block">
+		<h2>Let's Move Your</h2>
+		<h3>Business Forward<h3>
+		<p>Get in touch with Quay for freight forwarding and<br>
+		   logistics solutions tailored to your business needs.
+		</p>
+		</div>
+</div>
+</div>
+
+<div id="wrapper1">
+	<div class="message">
+		<h1>Send Us a Message</h1>
+		<p>Fill in the form and our team will get back to you shortly.</p> 
+		
+		<form class="contact-form" action="send_enquiry.php" method="POST">
+		<div class="form-row">
+		
+		<div class="input-box">
+			<i class="fa-regular fa-user"></i>
+			<input type="text" name="name" 
+			placeholder="Name*" required>
+		</div>
+		
+		<div class="input-box">
+			<i class="fa-regular fa-building"></i>
+			<input type="text" name="company" placeholder="Company*" required>
+		</div>
+		</div>
+		
+		<div class="form-row">
+		
+		<div class="input-box">
+			<i class="fa-regular fa-envelope"></i>
+			<input type="email" name="email" placeholder="Email*" required>
+		</div>
+		
+		<div class="input-box">
+			<i class="fa-solid fa-phone"></i>
+			<input type="tel" name="phone" placeholder="Phone*" required>
+		</div>
+		</div>
+		
+		<div class="input-box full-width">
+			<i class="fa-solid fa-globe"></i>
+		
+		<select name="service" required>
+			<option value="" disabled selected>Service Interest*</option>
+			<option value="sea-freight">Sea Freight</option>
+			<option value="air-freight">Air Freight</option>
+			<option value="haulage">Haulage & Transport</option>
+			<option value="custom-clearance">Custom Clearance</option>
+			<option value="warehousing">Warehousing</option>
+			<option value="cargo-insurance">Cargo Insurance</option>
+		</select>
+		
+		<i class="fa-solid fa-chevron-down dropdown-icon"></i>
+		</div>
+		
+		<!-- ORIGIN & DESTINATION -->
+<div class="form-row route-row">
+
+    <div class="input-box">
+        <i class="fa-solid fa-location-dot"></i>
+        <input
+            type="text"
+            name="origin"
+            placeholder="Origin (Port / City / Country)*"
+            required
+        >
+    </div>
+
+    <div class="input-box">
+        <i class="fa-solid fa-location-arrow"></i>
+        <input
+            type="text"
+            name="destination"
+            placeholder="Destination (Port / City / Country)*"
+            required
+        >
+    </div>
+
+</div>
+		
+		<div class="input-box full-width message-box">
+		
+			<i class="fa-regular fa-comment-dots"></i>
+			
+			<textarea name="message" placeholder="Your Message*" required></textarea>
+			
+		</div>
+
+		<button type="submit" class="send-btn">Send Enquiry</button>
+		</form>
+</div> 
+</div>
+
+<div id="wrapper2">
+    <div class="inside">
+	<div class="map-container">
+	<h2>QUAY Global Logistics Sdn.Bhd</h2>
+		<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3636.365526460716!2d101.45345929999999!3d3.1155627999999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cc530326a87025%3A0xaed1917d22f8a4fe!2sQUAY%20Global%20Logistics%20Sdn.Bhd.!5e1!3m2!1sen!2smy!4v1793676272046!5m2!1sen!2smy" width="700" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+				allowfullscreen>
+		</iframe>
+	</div>
+	
+	
+        <div class="contact-row">
+            <div class="email">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <div class="contact-text">
+                <h1>EMAIL US</h1>
+                <p>hfyeow@outlook.com.my</p>
+            </div>
+        </div>
+
+        <div class="contact-row">
+            <div class="phone-circle">
+                <i class="fa-solid fa-phone"></i>
+            </div>
+
+            <div class="contact-text">
+                <h2>CALL OUR TEAM</h2>
+                <p>03-3003 3756</p>
+            </div>
+        </div>
+
+        <div class="contact-row">
+            <div class="business-circle">
+                <i class="fa-regular fa-clock"></i>
+            </div>
+
+            <div class="contact-text">
+                <h3>BUSINESS HOURS</h3>
+                <p>Mon – Fri 0900 – 1800</p>
+                <p>Sat – Sun Closed</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div id="wrapper3">
+<div class="word">
+	<h1>We Look Forward to Hearing from You</h1>
+	<p>Whether you have a shipment enquiry, need a quotation or would like to discuss<br> 
+	   our logistics solutions, our team is ready to assist you.
+	</p>
+	<div class="vertical-line"></div>
+	<div class="horinzontol-line"></div>
+	<h2>Go Global</h2>
+	<h3>with Quay.</h3>
+</div>
+</div>
+
+<div id ="wrapper8">
+	<div class="imagecontent1">
+		<img src="QUAYwhitelogo.png" alt="logo123">
+	<div class="content1">
+		<b><a href="mailto:quaygroup@quaylog.com.my?subject=Enquiry%20to%20QUAY">quaygroup@quaylog.com.my</a></b>
+		<b><a href="tel:+0330033756">+03-30033756</b></a>
+		<p>VA-01-03A,No.1, Jalan Setia Murni U13/51,Setia<br>Alam,40170 Shah Alam,Selangor,Malaysia.</p>
+	</div>
+	<div class="content2">
+		<h1>Online Tools</h1>
+		<a href="book.html">Book</a>
+		<a href="quote.html">Get a quote</a>
+	</div>
+	<div class="content3">
+		
+		<h1>Our Services</h1>
+		<a href="services.html">Sea Freight</a>
+		<a href="services.html">Air Freight</a>
+		<a href="services.html">Custom Clearance</a>
+		<a href="services.html">Haulage & Transportation</a>
+		<a href="services.html">Project Cargo</a>
+		<a href="services.html">Warehouse</a>
+		
+	</div>
+	<div class="content4">
+	<h1>Quick link</h1>
+		<a href="services.html">Services</a>
+		<a href="news.html">News</a>
+		<a href="about.html">About QUAY</a>
+		<a href="contact.html">Contact Us</a>
+	</div>
+	<div class="content5">
+	<p>QUAY Global Logistics<i class="fa fa-copyright"></i> All right reserved</p>
+	</div>
+</div>
+</div>
+</body>
+</html>
